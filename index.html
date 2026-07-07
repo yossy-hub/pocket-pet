@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pixel Egg Pal</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="device" aria-label="Pixel Egg Pal">
+        <div class="device-shine"></div>
+        <header class="brand">
+          <span>Pixel Egg Pal</span>
+          <small>vpet-96</small>
+        </header>
+
+        <section class="screen" aria-live="polite">
+          <div class="lcd-grid"></div>
+          <div class="status-strip">
+            <span id="clock">--:--</span>
+            <span id="stage">EGG</span>
+            <span id="mood">...</span>
+          </div>
+
+          <div id="scene" class="scene">
+            <div id="message" class="message">起動中...</div>
+            <div id="weather" class="weather"></div>
+            <div id="pet" class="pet egg idle" role="img" aria-label="virtual pet">
+              <div class="pet-face">
+                <span class="eye eye-left"></span>
+                <span class="eye eye-right"></span>
+                <span class="mouth"></span>
+              </div>
+            </div>
+            <div id="floor-items" class="floor-items"></div>
+          </div>
+
+          <div class="meters">
+            <div class="meter"><span>HGR</span><i id="meter-hunger"></i></div>
+            <div class="meter"><span>JOY</span><i id="meter-happy"></i></div>
+            <div class="meter"><span>ENG</span><i id="meter-energy"></i></div>
+            <div class="meter"><span>CLN</span><i id="meter-clean"></i></div>
+          </div>
+        </section>
+
+        <nav class="actions" aria-label="care actions">
+          <button data-action="feed" title="ごはん"><span class="icon">🍙</span><span>Food</span></button>
+          <button data-action="snack" title="おやつ"><span class="icon">★</span><span>Treat</span></button>
+          <button data-action="play" title="遊ぶ"><span class="icon">◆</span><span>Play</span></button>
+          <button data-action="clean" title="掃除"><span class="icon">⌁</span><span>Clean</span></button>
+          <button data-action="meds" title="くすり"><span class="icon">✚</span><span>Meds</span></button>
+          <button data-action="lights" title="ライト"><span class="icon">☾</span><span>Light</span></button>
+          <button data-action="stats" title="詳細"><span class="icon">▤</span><span>Status</span></button>
+          <button data-action="discipline" title="しつけ"><span class="icon">!</span><span>Train</span></button>
+        </nav>
+
+        <div class="hard-buttons" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </section>
+
+      <aside class="log-panel">
+        <div class="panel-head">
+          <h1>育成ログ</h1>
+          <button id="reset" type="button">Reset</button>
+        </div>
+        <ol id="log"></ol>
+      </aside>
+    </main>
+
+    <div id="game-modal" class="modal" hidden>
+      <div class="mini-game">
+        <h2>Catch Star</h2>
+        <p id="game-copy">左右どちらに落ちるか選んでください。</p>
+        <div class="game-lane">
+          <span id="falling-star">★</span>
+          <span class="catcher left"></span>
+          <span class="catcher right"></span>
+        </div>
+        <div class="game-buttons">
+          <button data-guess="left">Left</button>
+          <button data-guess="right">Right</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
