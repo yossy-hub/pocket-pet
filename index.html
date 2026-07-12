@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Pixel Egg Pal</title>
+    <link rel="icon" href="data:," />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
@@ -23,6 +24,13 @@
             <span id="mood">...</span>
           </div>
 
+          <nav class="actions actions-top" aria-label="primary care actions">
+            <button data-action="feed" title="ごはん"><span class="icon">🍙</span><span>Food</span></button>
+            <button data-action="snack" title="おやつ"><span class="icon">★</span><span>Treat</span></button>
+            <button data-action="play" title="遊ぶ"><span class="icon">◆</span><span>Play</span></button>
+            <button data-action="clean" title="掃除"><span class="icon">⌁</span><span>Clean</span></button>
+          </nav>
+
           <div id="scene" class="scene">
             <div id="message" class="message">起動中...</div>
             <div id="weather" class="weather"></div>
@@ -36,6 +44,13 @@
             <div id="floor-items" class="floor-items"></div>
           </div>
 
+          <nav class="actions actions-bottom" aria-label="support care actions">
+            <button data-action="meds" title="くすり"><span class="icon">✚</span><span>Meds</span></button>
+            <button data-action="lights" title="ライト"><span class="icon">☾</span><span>Light</span></button>
+            <button data-action="stats" title="詳細"><span class="icon">▤</span><span>Status</span></button>
+            <button data-action="discipline" title="しつけ"><span class="icon">!</span><span>Train</span></button>
+          </nav>
+
           <div class="meters">
             <div class="meter"><span>HGR</span><i id="meter-hunger"></i></div>
             <div class="meter"><span>JOY</span><i id="meter-happy"></i></div>
@@ -43,17 +58,6 @@
             <div class="meter"><span>CLN</span><i id="meter-clean"></i></div>
           </div>
         </section>
-
-        <nav class="actions" aria-label="care actions">
-          <button data-action="feed" title="ごはん"><span class="icon">🍙</span><span>Food</span></button>
-          <button data-action="snack" title="おやつ"><span class="icon">★</span><span>Treat</span></button>
-          <button data-action="play" title="遊ぶ"><span class="icon">◆</span><span>Play</span></button>
-          <button data-action="clean" title="掃除"><span class="icon">⌁</span><span>Clean</span></button>
-          <button data-action="meds" title="くすり"><span class="icon">✚</span><span>Meds</span></button>
-          <button data-action="lights" title="ライト"><span class="icon">☾</span><span>Light</span></button>
-          <button data-action="stats" title="詳細"><span class="icon">▤</span><span>Status</span></button>
-          <button data-action="discipline" title="しつけ"><span class="icon">!</span><span>Train</span></button>
-        </nav>
 
         <div class="hard-buttons" aria-hidden="true">
           <span></span><span></span><span></span>
