@@ -297,7 +297,7 @@ button {
   position: absolute;
   display: block;
   content: "";
-  background: currentColor;
+  background: transparent;
 }
 
 .pet.egg::before {
@@ -306,7 +306,8 @@ button {
   width: 50px;
   height: 72px;
   border-radius: 50% 50% 44% 44%;
-  box-shadow: inset 0 -12px 0 rgba(255, 255, 255, 0.18);
+  border: 5px solid currentColor;
+  box-shadow: inset 0 -10px 0 rgba(38, 60, 53, 0.10);
 }
 
 .pet.baby::before {
@@ -315,6 +316,7 @@ button {
   width: 62px;
   height: 56px;
   border-radius: 48% 48% 42% 42%;
+  border: 5px solid currentColor;
 }
 
 .pet.child::before,
@@ -325,6 +327,7 @@ button {
   width: 68px;
   height: 70px;
   border-radius: 44% 44% 38% 38%;
+  border: 5px solid currentColor;
 }
 
 .pet.child::after,
@@ -334,6 +337,7 @@ button {
   top: 6px;
   width: 12px;
   height: 18px;
+  background: currentColor;
   box-shadow: 26px 0 0 currentColor;
 }
 
@@ -343,6 +347,7 @@ button {
   top: 19px;
   width: 16px;
   height: 12px;
+  background: currentColor;
   box-shadow: 76px 0 0 currentColor;
 }
 
@@ -351,6 +356,7 @@ button {
   top: -11px;
   width: 34px;
   height: 7px;
+  background: currentColor;
 }
 
 .pet.form-spark::after {
@@ -358,6 +364,7 @@ button {
   top: 8px;
   width: 17px;
   height: 17px;
+  background: currentColor;
   clip-path: polygon(50% 0, 62% 35%, 100% 50%, 62% 65%, 50% 100%, 38% 65%, 0 50%, 38% 35%);
 }
 
@@ -371,6 +378,7 @@ button {
   top: 75px;
   width: 70px;
   height: 9px;
+  background: currentColor;
   opacity: 0.75;
 }
 
@@ -379,6 +387,7 @@ button {
   top: 0;
   width: 10px;
   height: 23px;
+  background: currentColor;
   box-shadow: 15px 7px 0 currentColor;
   transform: rotate(-12deg);
 }
@@ -392,6 +401,7 @@ button {
   top: 34px;
   width: 18px;
   height: 22px;
+  background: currentColor;
   box-shadow: 62px 0 0 currentColor;
   clip-path: polygon(0 50%, 100% 0, 82% 100%);
 }
@@ -405,6 +415,7 @@ button {
   top: 0;
   width: 24px;
   height: 12px;
+  background: currentColor;
   box-shadow: none;
 }
 
@@ -416,6 +427,7 @@ button {
   width: 78px;
   height: 58px;
   border-radius: 50% 50% 42% 42%;
+  border: 5px solid currentColor;
 }
 
 .pet.form-bun::after,
@@ -425,6 +437,7 @@ button {
   width: 16px;
   height: 16px;
   border-radius: 50%;
+  background: currentColor;
   box-shadow: 30px 0 0 currentColor;
 }
 
@@ -432,6 +445,7 @@ button {
 .pet.form-shadow::before,
 .pet.form-wisp::before {
   border-radius: 50% 50% 50% 16%;
+  border: 5px solid currentColor;
   transform: rotate(5deg);
 }
 
@@ -442,6 +456,7 @@ button {
   top: 74px;
   width: 58px;
   height: 16px;
+  background: currentColor;
   clip-path: polygon(0 0, 24% 100%, 48% 0, 72% 100%, 100% 0);
 }
 
@@ -452,6 +467,7 @@ button {
   width: 14px;
   height: 14px;
   border-radius: 50% 50% 0 50%;
+  background: currentColor;
   box-shadow: 18px -5px 0 currentColor, 36px 0 0 currentColor;
   transform: rotate(45deg);
 }
@@ -459,6 +475,7 @@ button {
 .pet.form-comet::before,
 .pet.form-nova::before {
   border-radius: 48% 28% 48% 38%;
+  border: 5px solid currentColor;
 }
 
 .pet.form-comet::after,
@@ -467,6 +484,7 @@ button {
   top: 42px;
   width: 20px;
   height: 12px;
+  background: currentColor;
   box-shadow: 72px -18px 0 currentColor;
   clip-path: polygon(0 50%, 100% 0, 75% 50%, 100% 100%);
 }
@@ -478,6 +496,7 @@ button {
   width: 64px;
   height: 76px;
   border-radius: 24% 24% 42% 42%;
+  border: 5px solid currentColor;
 }
 
 .pet.form-scout::after,
@@ -486,6 +505,7 @@ button {
   top: 4px;
   width: 62px;
   height: 14px;
+  background: currentColor;
   box-shadow: none;
 }
 
@@ -495,11 +515,13 @@ button {
   top: 46px;
   width: 13px;
   height: 18px;
+  background: currentColor;
   box-shadow: 70px 0 0 currentColor;
 }
 
 .pet.form-mender::before {
   border-radius: 38% 50% 38% 50%;
+  border: 5px solid currentColor;
 }
 
 .pet.form-mender::after {
@@ -507,6 +529,7 @@ button {
   top: 2px;
   width: 8px;
   height: 24px;
+  background: currentColor;
   box-shadow: 0 0 0 currentColor;
 }
 
@@ -515,6 +538,7 @@ button {
   top: -6px;
   width: 24px;
   height: 8px;
+  background: currentColor;
 }
 
 .pet.form-chef::after {
@@ -523,6 +547,7 @@ button {
   width: 16px;
   height: 18px;
   border-radius: 50% 50% 0 0;
+  background: currentColor;
   box-shadow: 16px -6px 0 currentColor, 32px 0 0 currentColor;
 }
 
@@ -542,6 +567,7 @@ button {
   top: 11px;
   width: 8px;
   height: 10px;
+  background: currentColor;
 }
 
 .eye-left {
@@ -557,6 +583,7 @@ button {
   top: 28px;
   width: 12px;
   height: 6px;
+  background: currentColor;
 }
 
 .pet.sick {
